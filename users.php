@@ -1,9 +1,9 @@
 <?php 
 // Data sementara sebelum topik 3.0 (MySQL) | Temporary data before topic 3.0 (MySQL) 
-// Jana hash anda sendiri dalam Amali 2 | Generate your own hash in Lab task 2 return  
-[   
+// Jana hash anda sendiri dalam Amali 2 | Generate your own hash in Lab task 2 
+return [   
     'ali@example.com' => [ 
         'name' => 'Ali bin Abu', 
-        'hash' => 'TAMPAL_HASH_DI_SINI', 
+        'hash' => '$2y$10$Y.GCxvs5gIk5etYzaFhWvu06t9n.3nG9u5L8egcY7ziEpWZrVm75u', 
     ], 
 ]; 

@@ -5,7 +5,9 @@ Dfp40443\e;
  '/helpers.php'; require_login(); 
  
 // Baca kuki lama, kemudian simpan masa baharu (30 hari) 
-// Read the old cookie, then store the new time (30 days) $last_visit = (string) filter_input(INPUT_COOKIE, 'last_visit'); setcookie('last_visit', date('d/m/Y H:i'), [ 
+// Read the old cookie, then store the new time (30 days) 
+$last_visit = (string) filter_input(INPUT_COOKIE, 'last_visit'); 
+setcookie('last_visit', date('d/m/Y H:i'), [ 
     'expires'  => time() + 60 * 60 * 24 * 30, 
     'path'     => '/', 
     'httponly' => true, 

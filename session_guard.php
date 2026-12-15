@@ -1,11 +1,16 @@
-<?php const TIMEOUT = 900;   // 15 minit, dalam saat | 15 minutes, in seconds date_default_timezone_set('Asia/Kuala_Lumpur'); 
+<?php 
+const TIMEOUT = 900;   // 15 minit, dalam saat | 15 minutes, in seconds
+date_default_timezone_set('Asia/Kuala_Lumpur'); 
  
-// Kuki sesi yang selamat | A secure session cookie session_set_cookie_params([     'httponly' => true, 
+// Kuki sesi yang selamat | A secure session cookie 
+session_set_cookie_params([     
+    'httponly' => true, 
     'samesite' => 'Lax', 
     'secure'   => !empty($_SERVER['HTTPS']),   // aktif dengan HTTPS | on with HTTPS 
 ]); session_start(); 
  
-/** Tamatkan sesi sepenuhnya | End the session completely */ function end_session(): void 
+/** Tamatkan sesi sepenuhnya | End the session completely */ 
+function end_session(): void 
 {     session_unset();     setcookie(session_name(), '', time() - 3600, '/');   // padam kuki | delete cookie     session_destroy(); 
 } 
  
