@@ -15,7 +15,8 @@ function end_session(): void
       session_destroy(); 
 } 
  
-/** Benarkan pengguna yang telah log masuk sahaja | Allow logged-in users only */ function require_login(): void 
+/** Benarkan pengguna yang telah log masuk sahaja | Allow logged-in users only */ 
+function require_login(): void 
 {     if (($_SESSION['authenticated'] ?? false) !== true) {        
            header('Location: login.php?error=login');        
            exit; 
