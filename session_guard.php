@@ -11,7 +11,8 @@ session_set_cookie_params([
  
 /** Tamatkan sesi sepenuhnya | End the session completely */ 
 function end_session(): void 
-{     session_unset();     setcookie(session_name(), '', time() - 3600, '/');   // padam kuki | delete cookie     session_destroy(); 
+{     session_unset();     setcookie(session_name(), '', time() - 3600, '/');   // padam kuki | delete cookie     
+      session_destroy(); 
 } 
  
 /** Benarkan pengguna yang telah log masuk sahaja | Allow logged-in users only */ function require_login(): void 
